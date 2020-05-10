@@ -35,6 +35,7 @@ While answering the question "Is this tweet hateful?",  you must take into accou
 
 
 A.       the tweet content MUST have **X** as main TARGET, or even a single individual, but considered for his/her membership in that category (and NOT for the individual characteristics) 
+
 B.      we must deal with a message that spreads, incites, promotes or justifies HATRED OR VIOLENCE TOWARDS THE TARGET, or a message that aims at dehumanizing, hurting or intimidating the target.
 A tweet can be considered hateful if both of these conditions are true AND at least one of the following statements is true:
 
@@ -52,6 +53,7 @@ B.      It does not have X as main target*:  * @campaignforleo Ireland is a neut
 While answering the question "Is this tweet offensive?",  you must take into account the following aspects:
 
 A.       the tweet content MUST have X as main TARGET, or even a single individual, but considered for his/her membership in that category (and NOT for the individual characteristics) 
+
 B.      we must deal with a message that focuses on the potentially HURTFUL EFFECT of the tweet content on a given target
 
 A tweet can be considered offensive if both of these conditions are true AND at least one of the following statements is true:
