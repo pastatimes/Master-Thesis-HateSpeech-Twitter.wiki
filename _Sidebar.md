@@ -1,1 +1,1 @@
-This is a sidebar
+The required steps that were needed for labelling
