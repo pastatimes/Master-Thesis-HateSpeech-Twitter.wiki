@@ -1,0 +1,1 @@
+A comparison of Trump his tweeting style from 2015 to 2020 with respect to hate speech
