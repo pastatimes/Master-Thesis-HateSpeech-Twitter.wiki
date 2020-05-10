@@ -1,1 +1,1 @@
-The required steps that were needed for labelling
+The different steps that are needed for labelling
