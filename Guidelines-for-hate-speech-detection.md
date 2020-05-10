@@ -1,7 +1,7 @@
 Guidelines for hate speech against target X 
 Below are some instructions on the questions you have to answer for this job.
  
-Hate Speech
+**Hate Speech**
 While answering the question "Is this tweet hateful?",  you must take into account the following aspects:
 1.       the tweet content MUST have X as main TARGET, or even a single individual, but considered for his/her membership in that category (and NOT for the individual characteristics) 
 2.      we must deal with a message that spreads, incites, promotes or justifies HATRED OR VIOLENCE TOWARDS THE TARGET, or a message that aims at dehumanizing, hurting or intimidating the target
@@ -22,6 +22,7 @@ Here a list of other aspects that are NOT considered hate speech in this study:
 •       NOT HATEFUL tweet:
 1.      It does not incite hatred*:  Hundreds of Syrian refugees started crossing the border from Lebanon on Saturday. *
 2.      It does not have X as main target*:  * @campaignforleo Ireland is a neutral and independent country which is NOT part of any military alliance. Please do not     forget that and act like Ireland is a vassal state of the UK or the EU. PLEASE DO NOT ENGAGE IN STUPID and DAMAGING ACTIONS AGAINST RUSSIA. Keep good relations with Russia!
+
 Offensive Language
 While answering the question "Is this tweet offensive?",  you must take into account the following aspects:
 1.       the tweet content MUST have X as main TARGET, or even a single individual, but considered for his/her membership in that category (and NOT for the individual characteristics) 
@@ -33,6 +34,7 @@ A tweet can be considered offensive if both of these conditions are true AND at 
 •       there is derisive intent
 •       the target group is addressed to by means of outrageous or degrading expressions
 •       An overtly insulting language is used
+
 Neutral language
 If none of these previous conditions apply, then your answer will be 'Neutral'
 
