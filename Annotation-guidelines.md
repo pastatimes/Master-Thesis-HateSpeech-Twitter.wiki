@@ -20,6 +20,8 @@ More specifically, hate speech against immigrants, migrants, refugees, ethniciti
 
 HS identification is a challenging task that can be subject to individual biases, especially considering the fact that there is no single distinctive factor in drawing the line between HS and not-HS, but a set of variables that should be considered case by case. Therefore, while answering our questions,  I ask you to CAREFULLY READ THE GUIDELINES provided in the next section.
 
+***
+
 IMPORTANT to keep in mind is that hate speech is often indirect and in that case can only be derived from the context and not so much from the explicit mentioning of e.g. immigrants.
 
 Below are some instructions on the questions you have to answer for this job. I will refer to the targets of hate speech as the target groups. These groups can be divided into three categories:
@@ -30,6 +32,8 @@ Below are some instructions on the questions you have to answer for this job. I 
 
 From this point onwards I will use the definition target group (X) while referring to ALL of these targeted groups.
 
+***
+
 ### **Hate Speech**
 While answering the question "Is this tweet hateful?",  you must take into account the following aspects:
 
@@ -39,15 +43,21 @@ A.       the tweet content MUST have **X** as main TARGET, or even a single indi
 B.      we must deal with a message that spreads, incites, promotes or justifies HATRED OR VIOLENCE TOWARDS THE TARGET, or a message that aims at dehumanizing, hurting or intimidating the target.
 A tweet can be considered hateful if both of these conditions are true AND at least one of the following statements is true:
 
-•       it implies or legitimates discriminating attitudes or policies against the given target
-•       there is an allusion to a potential threat posed by the presence of the target, or its alleged outnumbering with respect to the native population
-•       there is a sense of dissatisfaction and frustration, which may also result in overt hostility, due to the (perceived) privileged treatment granted to the target group by the government
-•       there is the reference (whether explicit or just implied) to violent actions of any kind perpetrated against the given target of the message
+* it implies or legitimates discriminating attitudes or policies against the given target
+* there is an allusion to a potential threat posed by the presence of the target, or its alleged outnumbering with respect to the native population
+* there is a sense of dissatisfaction and frustration, which may also result in overt hostility, due to the (perceived) privileged treatment granted to the target group by the government
+* there is the reference (whether explicit or just implied) to violent actions of any kind perpetrated against the given target of the message
+***
+
 
 ### Examples of tweets that are NOT hate speech
 _NOT HATEFUL tweet:_
+
 A. It does not incite hatred*:  Hundreds of Syrian refugees started crossing the border from Lebanon on Saturday. *
+
 B.      It does not have X as main target*:  * @campaignforleo Ireland is a neutral and independent country which is NOT part of any military alliance. Please do not   forget that and act like Ireland is a vassal state of the UK or the EU. PLEASE DO NOT ENGAGE IN STUPID and DAMAGING ACTIONS AGAINST RUSSIA. Keep good relations with Russia!
+
+***
 
 ### **Offensive Language**
 While answering the question "Is this tweet offensive?",  you must take into account the following aspects:
